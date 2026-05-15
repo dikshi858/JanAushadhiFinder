@@ -1,0 +1,60 @@
+package com.example.janaushadhi.data.remote
+
+import com.example.janaushadhi.data.local.MedicineEntity
+
+data class MedicineDto(
+    val id: String,
+    val name: String,
+    val nameHi: String? = null,
+    val nameKn: String? = null,
+    val nameTe: String? = null,
+    val nameTa: String? = null,
+    val genericName: String,
+    val genericNameHi: String? = null,
+    val genericNameKn: String? = null,
+    val genericNameTe: String? = null,
+    val genericNameTa: String? = null,
+    val type: String,
+    val strength: String,
+    val price: Double,
+    val brandedPrice: Double,
+    val manufacturer: String,
+    val usage: String,
+    val usageHi: String? = null,
+    val usageKn: String? = null,
+    val usageTe: String? = null,
+    val usageTa: String? = null,
+    val dosage: String,
+    val sideEffects: String,
+    val category: String
+) {
+    fun toMedicineEntity(): MedicineEntity = MedicineEntity(
+        id = id,
+        name = name,
+        nameHi = nameHi ?: name,
+        nameKn = nameKn ?: name,
+        nameTe = nameTe ?: name,
+        nameTa = nameTa ?: name,
+        genericName = genericName,
+        genericNameHi = genericNameHi ?: genericName,
+        genericNameKn = genericNameKn ?: genericName,
+        genericNameTe = genericNameTe ?: genericName,
+        genericNameTa = genericNameTa ?: genericName,
+        type = type,
+        strength = strength,
+        price = price,
+        brandedPrice = brandedPrice,
+        manufacturer = manufacturer,
+        usage = usage,
+        usageHi = usageHi ?: usage,
+        usageKn = usageKn ?: usage,
+        usageTe = usageTe ?: usage,
+        usageTa = usageTa ?: usage,
+        dosage = dosage,
+        sideEffects = sideEffects,
+        category = category,
+        isFavorite = false,
+        availability = "In Stock",
+        isPopular = false
+    )
+}

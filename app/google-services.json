@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "118665058333",
+    "project_id": "janaushadhifinder-247c2",
+    "storage_bucket": "janaushadhifinder-247c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:118665058333:android:fd42df605be223ccfbcef4",
+        "android_client_info": {
+          "package_name": "com.example.janaushadhi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYEL-IZQg0URxVjd6T_ES1qTL8DLRTvQw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
