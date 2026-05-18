@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Jan Aushadhi Finder
 
 A production-ready Android application to find generic medicines and Jan Aushadhi Kendras near you.
@@ -60,3 +61,6 @@ A production-ready Android application to find generic medicines and Jan Aushadh
 2. Generate Signed Bundle/APK from Android Studio.
 3. Upload to Google Play Store Console.
 4. Set up Firebase App Distribution for internal testing.
+=======
+# JanAushadhiFinder
+>>>>>>> 42c4af5c7e9e34497ef87cd7d6cdb1fa69d095ca
